@@ -8,11 +8,9 @@
       <p class="text-muted mb-0">Gestion et consultation des produits</p>
     </div>
 
-```
-<button class="btn btn-primary">
+<a class="btn btn-primary" routerLink="/add-prod">
   <i class="bi bi-plus-lg"></i> Ajouter un produit
-</button>
-```
+</a>
 
   </div>
 
@@ -20,7 +18,6 @@
 
   <div class="card border-0 shadow-sm rounded-4">
 
-```
 <div class="card-header bg-primary text-white py-3 rounded-top-4">
   <h5 class="mb-0">
     <i class="bi bi-box-seam me-2"></i>
@@ -72,16 +69,16 @@
               </span>
             </td>
 
-            <!-- <td class="text-center">
+            <td class="text-center">
 
-              <a class="btn btn-success me-2" [routerLink]="['/updateProduit', produit.idProduit]">Modifier</a>
+              <a class="btn btn-success me-2" [routerLink]="['/updateProduit', produit.id]">Modifier</a>
 
               <button class="btn btn-sm btn-outline-danger" (click)="supprimerProduit(produit)">
                 <i class="bi bi-trash" ></i>
                 Supprimer
               </button>
 
-            </td> -->
+            </td>
 
           </tr>
 
@@ -100,7 +97,6 @@
     Total des produits : <strong>{{ produits.length }}</strong>
   </small>
 </div>
-```
 
   </div>
 
